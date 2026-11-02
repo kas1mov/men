@@ -261,7 +261,7 @@
         /* Gift lid */
         .gift-lid {
             position: absolute;
-            bottom: 162px;
+            bottom: 170px;
             left: 50%;
             transform: translateX(-50%);
             width: 240px;
@@ -714,7 +714,15 @@
         /* ========== RESPONSIVE ========== */
         @media (max-width: 480px) {
             #giftWrapper {
-                transform: scale(0.8);
+                width: 280px;
+                height: 340px;
+                animation: giftLevitateMobile 5s ease-in-out infinite;
+            }
+            @keyframes giftLevitateMobile {
+                0%, 100% { transform: translateY(0) scale(0.8) rotateY(0deg) rotateX(0deg); }
+                25% { transform: translateY(-14px) scale(0.8) rotateY(1deg) rotateX(0.5deg); }
+                50% { transform: translateY(-22px) scale(0.8) rotateY(0deg) rotateX(-0.5deg); }
+                75% { transform: translateY(-14px) scale(0.8) rotateY(-1deg) rotateX(0.5deg); }
             }
             .heart-stage {
                 width: 260px;
@@ -722,6 +730,14 @@
             }
             .heart-name {
                 font-size: 42px;
+            }
+            .gift-lid {
+                bottom: 170px;
+                width: 240px;
+                height: 48px;
+            }
+            .gift-lid .bow-container {
+                top: -40px;
             }
             .tap-text {
                 font-size: 22px;
@@ -748,7 +764,7 @@
             .gift-lid {
                 width: 280px;
                 height: 55px;
-                bottom: 192px;
+                bottom: 200px;
             }
             .gift-lid .bow-container {
                 top: -3px;
